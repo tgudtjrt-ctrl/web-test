@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나를 소개하는 지도</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <p class="header-label">MY PLACES MAP</p>
+      <h1>나를 소개하는 지도</h1>
+      <p class="header-desc">전주에서의 추억과 일상이 담긴 6곳을 지도 위에 펼쳤어요. 이모지 마커를 눌러 각 장소의 이야기를 확인해 보세요.</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <aside class="sidebar">
+      <h2>장소 목록</h2>
+      <ul id="place-list" class="place-list"></ul>
+    </aside>
+
+    <section class="map-section">
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Leaflet · OpenStreetMap</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
